@@ -1,0 +1,221 @@
+.journal-page .journal-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.journal-header h1 { font-size: 32px; color: var(--color-text); margin-bottom: 8px; }
+.journal-header p { color: var(--color-text3); font-size: 15px; }
+
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 20px 32px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--color-text2);
+}
+.stat-item strong { font-size: 22px; color: var(--color-primary); font-weight: 700; }
+
+.journal-tabs {
+  display: flex;
+  gap: 4px;
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 4px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+.journal-tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--color-text3);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.journal-tab.active {
+  background: var(--color-primary);
+  color: white;
+}
+.journal-tab:hover:not(.active) { background: var(--color-bg); color: var(--color-text2); }
+
+/* 日志列表 */
+.journal-list { display: flex; flex-direction: column; gap: 16px; }
+.journal-item {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s;
+}
+.journal-item:hover { box-shadow: var(--shadow-md); }
+.ji-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.ji-author { font-size: 13px; color: var(--color-primary); font-weight: 600; }
+.ji-title { font-size: 18px; color: var(--color-text); margin-bottom: 10px; line-height: 1.5; }
+.ji-content { font-size: 15px; color: var(--color-text2); line-height: 1.9; margin-bottom: 12px; }
+.ji-date { font-size: 12px; color: var(--color-text3); }
+
+/* 写日记 */
+.write-section { max-width: 700px; margin: 0 auto; }
+.write-form {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.write-form h3 { font-size: 20px; color: var(--color-text); margin-bottom: 4px; }
+.write-options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: center; }
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--color-text2);
+  cursor: pointer;
+  grid-column: 1 / -1;
+}
+.toggle-label input { accent-color: var(--color-primary); width: 16px; height: 16px; }
+
+.login-prompt {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  color: var(--color-text3);
+  font-size: 16px;
+}
+
+.my-journals h3 { font-size: 18px; margin-bottom: 16px; color: var(--color-text); }
+.my-journal-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+  background: var(--color-bg2);
+  border-radius: var(--radius-md);
+  margin-bottom: 10px;
+  border: 1px solid var(--color-border);
+}
+.my-journal-item strong { display: block; font-size: 14px; color: var(--color-text); margin-bottom: 4px; }
+.my-journal-item p { font-size: 13px; color: var(--color-text2); margin-bottom: 4px; }
+
+/* 情绪天气 */
+.mood-section { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.mood-today {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.mood-today h3 { font-size: 18px; color: var(--color-text); }
+.mood-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.mood-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border2);
+  background: var(--color-bg);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 12px;
+  color: var(--color-text2);
+}
+.mood-btn:hover { border-color: var(--color-primary-light); }
+.mood-btn.selected { font-weight: 600; color: var(--color-text); }
+.mood-emoji { font-size: 24px; }
+
+.mood-calendar {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  border: 1px solid var(--color-border);
+}
+.mood-calendar h3 { font-size: 18px; color: var(--color-text); margin-bottom: 16px; }
+.cal-weekdays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-bottom: 8px; }
+.cal-wd { text-align: center; font-size: 12px; color: var(--color-text3); font-weight: 600; padding: 4px 0; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.cal-cell {
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  border: 1px solid transparent;
+  cursor: default;
+  transition: all 0.2s;
+  min-width: 0;
+}
+.cal-cell.today { border-color: var(--color-primary); }
+.cal-cell.has-mood { border-color: transparent; }
+.cal-day { font-size: 11px; color: var(--color-text3); line-height: 1; }
+.cal-emoji { font-size: 14px; margin-top: 2px; }
+.mood-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.legend-item { font-size: 12px; color: var(--color-text2); }
+
+/* 身体记录 */
+.body-section { display: flex; flex-direction: column; gap: 28px; }
+.body-form {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  border: 1px solid var(--color-border);
+}
+.body-form h3 { font-size: 18px; margin-bottom: 20px; }
+.body-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.body-grid label { display: block; font-size: 13px; color: var(--color-text2); margin-bottom: 6px; }
+.body-note { grid-column: 1 / -1; }
+
+.body-records h3 { font-size: 18px; margin-bottom: 16px; }
+.body-table { background: white; border-radius: var(--radius-lg); border: 1px solid var(--color-border); overflow: hidden; }
+.bt-header, .bt-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  padding: 12px 20px;
+}
+.bt-header { background: var(--color-bg2); font-size: 13px; font-weight: 600; color: var(--color-text2); }
+.bt-row { font-size: 13px; color: var(--color-text2); border-top: 1px solid var(--color-border); }
+.bt-row:hover { background: var(--color-bg2); }
+
+@media (max-width: 768px) {
+  .mood-section { grid-template-columns: 1fr; }
+  .body-grid { grid-template-columns: repeat(2, 1fr); }
+  .write-options { grid-template-columns: 1fr; }
+  .journal-tabs { flex-wrap: wrap; }
+}

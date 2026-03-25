@@ -1,0 +1,21 @@
+# dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# build output
+frontend/dist/
+
+# env
+.env
+backend/.env
+frontend/.env
+
+# logs
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+*.db-shm
+*.db-wal
